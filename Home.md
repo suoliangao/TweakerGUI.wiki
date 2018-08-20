@@ -24,4 +24,4 @@ Holding nothing and right-click or left-click slot to remove all Items in the sl
 ### Advanced Mode:
 It is not finished yet.
 You can change some advanced item settings (transformDamage or use NBT etc.) in the future.
-![](https://github.com/suoliangao/TweakerGUI/blob/wiki/switch%20command.gif)
+![](https://github.com/suoliangao/TweakerGUI/blob/wiki/advanced%20mode.gif)
