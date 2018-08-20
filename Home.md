@@ -22,6 +22,6 @@ Holding nothing and right-click or left-click slot to remove all Items in the sl
 ### Switching Output Command:
 ![](https://github.com/suoliangao/TweakerGUI/blob/wiki/switch%20command.gif)
 ### Advanced Mode:
-It is not finished yet.
+It is not finished yet.<br>
 You can change some advanced item settings (transformDamage or use NBT etc.) in the future.
 ![](https://github.com/suoliangao/TweakerGUI/blob/wiki/advanced%20mode.gif)
